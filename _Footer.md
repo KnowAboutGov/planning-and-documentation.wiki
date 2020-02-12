@@ -1,1 +1,1 @@
-@copy; 2020 KnowAboutGov.com
+<span>&copy;</span>2020 KnowAboutGov.com
