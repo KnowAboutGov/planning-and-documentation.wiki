@@ -1,2 +1,2 @@
 * [Google](https://www.google.com)
-* [Wikipedia](https://www.wikipedia.org
+* [Wikipedia](https://www.wikipedia.org)
