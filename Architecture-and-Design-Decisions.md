@@ -10,7 +10,9 @@
 
 ## Front End
 
-## DevOps and Administration
+## DevOps and Administration Requirements
+__Documentation:__ Full software documentation involving all the systems
+
 
 
 
